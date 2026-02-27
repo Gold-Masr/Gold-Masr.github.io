@@ -216,21 +216,24 @@
     /* ── Screenshots ────────────────────────────────────────────────────── */
     .screenshots-inner {
       display: grid; grid-template-columns: 1fr 1fr;
-      gap: 70px; align-items: center;
+      gap: 60px; align-items: center;
     }
     .screenshots-phones {
-      display: flex; justify-content: center; gap: 20px; align-items: flex-end;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 16px; align-items: start;
     }
     .ss-phone {
-      width: 190px; border-radius: 32px;
-      border: 2px solid rgba(255,255,255,.1);
+      border-radius: 28px;
+      border: 2px solid rgba(245,200,0,.2);
       overflow: hidden; background: #000;
       box-shadow: 0 20px 60px rgba(0,0,0,.7);
-      transition: transform .3s;
+      transition: transform .3s, box-shadow .3s;
     }
-    .ss-phone:hover { transform: translateY(-6px); }
-    .ss-phone:first-child { transform: translateY(30px); }
-    .ss-phone:first-child:hover { transform: translateY(22px); }
+    .ss-phone:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 80px rgba(0,0,0,.8), 0 0 20px rgba(245,200,0,.15);
+    }
+    .ss-phone:nth-child(even) { margin-top: 32px; }
     .ss-phone img { width: 100%; display: block; }
     .screenshots-text .section-sub { margin-bottom: 32px; }
     .check-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
@@ -483,10 +486,16 @@
       <div class="screenshots-inner">
         <div class="screenshots-phones">
           <div class="ss-phone">
-            <img src="assets/screenshot1.png" alt="الشاشة الرئيسية" />
+            <img src="assets/screenshot1.png" alt="الشاشة الرئيسية - سعر الذهب" loading="lazy" />
           </div>
           <div class="ss-phone">
-            <img src="assets/screenshot2.png" alt="أسعار الأعيرة" />
+            <img src="assets/screenshot2.png" alt="أسعار الأعيرة" loading="lazy" />
+          </div>
+          <div class="ss-phone">
+            <img src="assets/screenshot3.png" alt="أسعار العملات الأجنبية" loading="lazy" />
+          </div>
+          <div class="ss-phone">
+            <img src="assets/screenshot4.png" alt="نظام التنبيهات" loading="lazy" />
           </div>
         </div>
         <div class="screenshots-text">
