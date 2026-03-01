@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GoldMasr – أسعار الذهب في مصر</title>
-  <meta name="description" content="تطبيق GoldMasr لمتابعة أسعار الذهب في مصر لحظة بلحظة. أسعار عيار 24 و21 و18 و14، الجنيه الذهبي المصري، مخطط بياني، تنبيهات الأسعار، وأسعار العملات." />
-  <meta name="keywords" content="أسعار الذهب, سعر الذهب اليوم, ذهب مصر, عيار 21, عيار 24, الجنيه الذهبي, GoldMasr" />
+  <meta name="description" content="تطبيق GoldMasr لمتابعة أسعار الذهب في مصر لحظة بلحظة. أسعار عيار 24 و21 و18 و14، الجنيه الذهبي، سعر الفضة، البترول، دولار الصاغة، وأسعار العملات." />
+  <meta name="keywords" content="أسعار الذهب, سعر الذهب اليوم, ذهب مصر, عيار 21, عيار 24, الجنيه الذهبي, دولار الصاغة, سعر الفضة, GoldMasr" />
   <meta property="og:title" content="GoldMasr – أسعار الذهب في مصر" />
   <meta property="og:description" content="تابع أسعار الذهب في مصر لحظة بلحظة مع تطبيق GoldMasr" />
   <meta property="og:image" content="assets/icon.png" />
@@ -189,7 +189,7 @@
     .features-header { text-align: center; margin-bottom: 60px; }
     .features-header .section-sub { margin: 0 auto; }
     .features-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
     }
     .feature-card {
       background: var(--bg3);
@@ -328,6 +328,7 @@
       .hero-stats { justify-content: center; }
       .hero-phones { margin-top: 50px; }
       .features-grid { grid-template-columns: repeat(2,1fr); }
+      .price-cards { grid-template-columns: repeat(2,1fr); }
       .screenshots-inner { grid-template-columns: 1fr; }
       .screenshots-phones { order: -1; }
       .price-cards { grid-template-columns: repeat(2,1fr); }
@@ -397,6 +398,10 @@
             <div>
               <div class="stat-num">6</div>
               <div class="stat-label">عملات أجنبية</div>
+            </div>
+            <div>
+              <div class="stat-num">🥈🛢️</div>
+              <div class="stat-label">فضة وبترول</div>
             </div>
           </div>
         </div>
@@ -471,6 +476,24 @@
         </div>
 
         <div class="feature-card">
+          <div class="feat-icon">🥈</div>
+          <div class="feat-title">سعر الفضة الفوري</div>
+          <p class="feat-desc">سعر جرام الفضة بالجنيه المصري وسعر الأوقية بالدولار، يتحدث تلقائياً كل دقيقة من مصادر دولية موثوقة.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feat-icon">🛢️</div>
+          <div class="feat-title">أسعار البترول العالمية</div>
+          <p class="feat-desc">تابع سعر برميل خام WTI وبرنت بالدولار الأمريكي بشكل فوري — مؤشر مهم لمتابعة السوق العالمي.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feat-icon">💵</div>
+          <div class="feat-title">دولار الصاغة</div>
+          <p class="feat-desc">يعرض التطبيق سعر دولار نقابة الصياغة المصرية المحسوب يومياً، وهو المعيار الحقيقي لتسعير الذهب في مصر.</p>
+        </div>
+
+        <div class="feature-card">
           <div class="feat-icon">🌐</div>
           <div class="feat-title">واجهة عربية كاملة</div>
           <p class="feat-desc">تطبيق مصمم بالكامل للغة العربية بواجهة أنيقة من اليمين إلى اليسار مخصصة للمستخدم المصري.</p>
@@ -504,6 +527,8 @@
           <p class="section-sub">صُمم التطبيق بخلفية داكنة وألوان ذهبية لتجربة مريحة في أي وقت من اليوم.</p>
           <ul class="check-list">
             <li>عرض فوري لسعر الجرام والجنيه الذهبي في الصفحة الرئيسية</li>
+            <li>سعر دولار الصاغة المحسوب يومياً من نقابة الصياغة</li>
+            <li>سعر الفضة بالجنيه المصري وأسعار البترول WTI وبرنت</li>
             <li>مخطط بياني تفاعلي بأوقات زمنية متعددة</li>
             <li>بطاقات أعيرة واضحة مع مؤشرات الارتفاع والانخفاض</li>
             <li>قسم مخصص لأسعار العملات الأجنبية مقابل الجنيه</li>
@@ -538,26 +563,26 @@
       <div class="price-cards">
         <div class="price-card">
           <div class="price-karat">عيار 24</div>
-          <span class="price-value">~8,000</span>
+          <span class="price-value">8,530</span>
           <div class="price-unit">ج.م / جرام</div>
         </div>
         <div class="price-card">
           <div class="price-karat">عيار 21</div>
-          <span class="price-value">~7,000</span>
+          <span class="price-value">7,460</span>
           <div class="price-unit">ج.م / جرام</div>
         </div>
         <div class="price-card">
           <div class="price-karat">عيار 18</div>
-          <span class="price-value">~6,000</span>
+          <span class="price-value">6,395</span>
           <div class="price-unit">ج.م / جرام</div>
         </div>
         <div class="price-card">
           <div class="price-karat">عيار 14</div>
-          <span class="price-value">~4,700</span>
+          <span class="price-value">4,975</span>
           <div class="price-unit">ج.م / جرام</div>
         </div>
       </div>
-      <p style="text-align:center;margin-top:20px;font-size:.82rem;color:var(--muted)">* الأسعار تقريبية — للأسعار الفعلية حمّل التطبيق الآن</p>
+      <p style="text-align:center;margin-top:20px;font-size:.82rem;color:var(--muted)">* آخر تحديث ١ مارس ٢٠٢٦ — للأسعار الفعلية اللحظية حمّل التطبيق الآن</p>
     </div>
   </section>
 
@@ -616,7 +641,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>جميع الحقوق محفوظة &copy; 2025 <a href="#">Labyrinth Code Ltd</a> · GoldMasr</p>
+        <p>جميع الحقوق محفوظة &copy; 2026 <a href="#">Gold Masr</a> · GoldMasr</p>
         <p style="margin-top:6px;font-size:.75rem">الأسعار المعروضة للاسترشاد فقط ولا تُعدّ نصيحة استثمارية</p>
       </div>
     </div>
